@@ -3,12 +3,12 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://starfall-yepf.onrender.com/",
+      "destination": "https://node-starfall.onrender.com/",
       "statusCode": 302
     },
     {
       "source": "/:path*",
-      "destination": "https://starfall-yepf.onrender.com/:path*",
+      "destination": "https://node-starfall.onrender.com/:path*",
       "statusCode": 302
     }
   ]
