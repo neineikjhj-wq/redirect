@@ -3,12 +3,12 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://node-starfall.onrender.com/",
+      "destination": "https://starfall-hurn.onrender.com/",
       "statusCode": 302
     },
     {
       "source": "/:path*",
-      "destination": "https://node-starfall.onrender.com/:path*",
+      "destination": "https://starfall-hurn.onrender.com//:path*",
       "statusCode": 302
     }
   ]
