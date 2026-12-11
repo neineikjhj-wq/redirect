@@ -3,12 +3,12 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://starfall-hurn.onrender.com/",
+      "destination": "ez--starfall--wv8dmcv44zz9.code.run",
       "statusCode": 302
     },
     {
       "source": "/:path*",
-      "destination": "https://starfall-hurn.onrender.com//:path*",
+      "destination": "ez--starfall--wv8dmcv44zz9.code.run//:path*",
       "statusCode": 302
     }
   ]
