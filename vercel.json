@@ -3,9 +3,14 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://ez--starfall--wv8dmcv44zz9.code.run/",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "destination": "https://ez--starfall--wv8dmcv44zz9.code.run/:path*",
-      "statusCode": 302
+      "permanent": false
     }
   ]
 }
